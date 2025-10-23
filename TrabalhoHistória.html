@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Romantismo no Brasil — Apresentação</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; /* dark blue */
+      --card:#0b1220;
+      --accent-1:#7dd3fc; /* cyan */
+      --accent-2:#86efac; /* green */
+      --accent-3:#fca5a5; /* rose */
+      --text:#e6eef8;
+      --muted:#9fb3c8;
+      --glass: rgba(255,255,255,0.04);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;color:var(--text);background:linear-gradient(180deg,var(--bg),#071021);}
+    .stage{height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+    .presentation{width:980px;max-width:calc(100% - 48px);height:640px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border-radius:14px;box-shadow:0 10px 40px rgba(2,6,23,0.7);overflow:hidden;display:grid;grid-template-columns:1fr 320px}
+    .slides{position:relative;padding:40px 48px;display:flex;align-items:center;justify-content:center}
+    .slide{width:100%;height:100%;display:none;flex-direction:column;gap:12px}
+    .slide.active{display:flex}
+    h1{margin:0;font-size:28px;letter-spacing:0.2px}
+    p{margin:0;font-size:17px;line-height:1.5;color:var(--muted)}
+    .lead{color:var(--text);font-weight:600}
+    .accent{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--glass);backdrop-filter: blur(4px);font-weight:700}
+    footer.slide-footer{margin-top:auto;display:flex;gap:12px;align-items:center}
+    .controls{padding:18px;display:flex;flex-direction:column;gap:18px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border-left:1px solid rgba(255,255,255,0.02)}
+    .controls .nav{display:flex;gap:8px;align-items:center;justify-content:center}
+    button.btn{appearance:none;border:0;padding:10px 14px;border-radius:10px;background:var(--glass);color:var(--text);cursor:pointer;font-weight:600}
+    button.primary{background:linear-gradient(90deg,var(--accent-1),var(--accent-2));color:#022;box-shadow:0 6px 18px rgba(125,211,252,0.12)}
+    .progress{height:10px;border-radius:999px;background:rgba(255,255,255,0.03);overflow:hidden}
+    .progress > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent-1),var(--accent-3));width:0%}
+    .thumbs{display:flex;gap:10px;flex-direction:column}
+    .thumb{padding:10px;border-radius:8px;background:rgba(255,255,255,0.02);font-size:13px;color:var(--muted)}
+    .small{font-size:13px;color:var(--muted)}
+    .meta{font-size:12px;color:var(--muted)}
+    .big-number{font-size:72px;font-weight:800;color:rgba(255,255,255,0.06);position:absolute;right:48px;top:32px}
+    /* responsive */
+    @media (max-width:980px){.presentation{grid-template-columns:1fr}.controls{display:none}.stage{padding:12px}.presentation{height:auto}} 
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <div class="presentation" role="application" aria-label="Apresentação Romantismo no Brasil">
+      <div class="slides">
+        <div class="big-number" id="bigNum">1</div>
+
+        <!-- Slide 1 -->
+        <section class="slide active" data-index="1" id="slide-1">
+          <h1>Introdução: O que foi o Romantismo</h1>
+          <p class="lead">O Romantismo foi um movimento artístico, literário e cultural que surgiu na Europa no final do século XVIII e chegou ao Brasil no século XIX.</p>
+          <p>Ele valorizava os sentimentos, a liberdade, a imaginação e o nacionalismo. No Brasil, o Romantismo ajudou a formar a identidade nacional após a Independência (1822).</p>
+          <footer class="slide-footer">
+            <span class="accent">Contexto histórico</span>
+            <span class="meta">Dica: use imagens da natureza e retratos de autores para ilustrar.</span>
+          </footer>
+        </section>
+
+        <!-- Slide 2 -->
+        <section class="slide" data-index="2" id="slide-2">
+          <h1>Motivos do surgimento</h1>
+          <p class="lead">O principal motivo do surgimento do Romantismo no Brasil foi o desejo de criar uma cultura própria, diferente da influência portuguesa.</p>
+          <p>Os escritores queriam mostrar o Brasil como um país independente, com sua natureza exuberante, povo e tradições. Além disso, o movimento refletia o clima de patriotismo e valorização da pátria após a Independência.</p>
+          <footer class="slide-footer">
+            <span class="accent">Motivações culturais</span>
+            <span class="meta">Sugestão: destaque mapas e elementos indígenas para contextualizar.</span>
+          </footer>
+        </section>
+
+        <!-- Slide 3 -->
+        <section class="slide" data-index="3" id="slide-3">
+          <h1>Quem organizou e principais autores</h1>
+          <p class="lead">O movimento foi organizado e fortalecido por escritores e poetas que se tornaram os principais nomes do Romantismo brasileiro:</p>
+          <ul>
+            <li>Gonçalves de Magalhães — considerado o introdutor do Romantismo no Brasil;</li>
+            <li>Gonçalves Dias — poemas nacionalistas e líricos (Canção do Exílio);</li>
+            <li>José de Alencar — romances indianistas (O Guarani, Iracema);</li>
+            <li>Álvares de Azevedo e Castro Alves — exploraram o amor, a morte e a liberdade.</li>
+          </ul>
+          <footer class="slide-footer">
+            <span class="accent">Autores-chave</span>
+            <span class="meta">Dica: colocar fotos ou trechos de poemas pode enriquecer o slide.</span>
+          </footer>
+        </section>
+
+        <!-- Slide 4 -->
+        <section class="slide" data-index="4" id="slide-4">
+          <h1>Início e características</h1>
+          <p class="lead">O Romantismo começou oficialmente no Brasil em 1836, com a publicação de <em>Suspiros Poéticos e Saudades</em>, de Gonçalves de Magalhães.</p>
+          <p>Principais características:</p>
+          <ul>
+            <li>Exaltação da natureza e do nacionalismo;</li>
+            <li>Idealização do amor e da mulher;</li>
+            <li>Valorização do índio como herói nacional;</li>
+            <li>Liberdade de expressão e emoção intensa.</li>
+          </ul>
+          <footer class="slide-footer">
+            <span class="accent">Características</span>
+            <span class="meta">Sugestão: use cores quentes e imagens românticas para compor.</span>
+          </footer>
+        </section>
+
+        <!-- Slide 5 -->
+        <section class="slide" data-index="5" id="slide-5">
+          <h1>Conclusão e legado</h1>
+          <p class="lead">O Romantismo marcou o início da literatura brasileira independente.</p>
+          <p>Ele ajudou a criar símbolos da identidade nacional e inspirou gerações futuras. Mesmo com o fim do movimento no fim do século XIX, suas ideias sobre emoção, liberdade e amor pela pátria continuam influenciando a arte e a literatura até hoje.</p>
+          <footer class="slide-footer">
+            <span class="accent">Legado</span>
+            <span class="meta">Fim da apresentação — obrigado!</span>
+          </footer>
+        </section>
+
+      </div>
+
+      <aside class="controls" aria-hidden="false">
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+            <div class="small">Slide <strong id="current">1</strong> / <strong id="total">5</strong></div>
+            <div class="small">Romantismo no Brasil</div>
+          </div>
+          <div class="progress" aria-hidden="true">
+            <i id="progressBar"></i>
+          </div>
+        </div>
+
+        <div class="nav">
+          <button class="btn" id="first" title="Primeiro">⏮</button>
+          <button class="btn" id="prev" title="Anterior">◀</button>
+          <button class="btn primary" id="next" title="Próximo">▶</button>
+          <button class="btn" id="last" title="Último">⏭</button>
+        </div>
+
+        <div class="thumbs">
+          <div class="thumb">1 — Introdução</div>
+          <div class="thumb">2 — Motivos do surgimento</div>
+          <div class="thumb">3 — Principais autores</div>
+          <div class="thumb">4 — Características</div>
+          <div class="thumb">5 — Conclusão</div>
+        </div>
+
+        <div style="margin-top:auto;display:flex;gap:8px;flex-direction:column">
+          <button class="btn" id="print">Imprimir / Salvar como PDF</button>
+          <button class="btn" id="toggleNotes">Mostrar/Ocultar Números</button>
+        </div>
+
+      </aside>
+    </div>
+  </div>
+
+  <script>
+    (function(){
+      const slides = Array.from(document.querySelectorAll('.slide'));
+      const total = slides.length;
+      const currentEl = document.getElementById('current');
+      const totalEl = document.getElementById('total');
+      const bigNum = document.getElementById('bigNum');
+      const progress = document.getElementById('progressBar');
+      let idx = 0;
+      totalEl.textContent = total;
+
+      function show(i){
+        slides.forEach(s=>s.classList.remove('active'));
+        const s = slides[i];
+        s.classList.add('active');
+        idx = i;
+        currentEl.textContent = (i+1);
+        bigNum.textContent = (i+1);
+        const pct = Math.round(((i+1)/total)*100);
+        progress.style.width = pct + '%';
+      }
+
+      document.getElementById('next').addEventListener('click', ()=> show(Math.min(idx+1,total-1)));
+      document.getElementById('prev').addEventListener('click', ()=> show(Math.max(idx-1,0)));
+      document.getElementById('first').addEventListener('click', ()=> show(0));
+      document.getElementById('last').addEventListener('click', ()=> show(total-1));
+      document.getElementById('print').addEventListener('click', ()=> window.print());
+      document.getElementById('toggleNotes').addEventListener('click', ()=> {
+        bigNum.style.display = bigNum.style.display === 'none' ? 'block' : 'none';
+      });
+
+      // keyboard
+      document.addEventListener('keydown', (e)=>{
+        if(e.key === 'ArrowRight' || e.key === 'PageDown') document.getElementById('next').click();
+        if(e.key === 'ArrowLeft' || e.key === 'PageUp') document.getElementById('prev').click();
+        if(e.key === 'Home') document.getElementById('first').click();
+        if(e.key === 'End') document.getElementById('last').click();
+      });
+
+      // swipe support for touch
+      let startX = null;
+      const root = document.querySelector('.slides');
+      root.addEventListener('touchstart', (e)=> startX = e.touches[0].clientX);
+      root.addEventListener('touchend', (e)=>{
+        if(startX === null) return;
+        const dx = e.changedTouches[0].clientX - startX;
+        if(dx < -40) document.getElementById('next').click();
+        if(dx > 40) document.getElementById('prev').click();
+        startX = null;
+      });
+
+      // initialize
+      show(0);
+
+      // allow clicking thumbnails to jump
+      document.querySelectorAll('.thumbs .thumb').forEach((t, i)=> t.addEventListener('click', ()=> show(i)));
+    })();
+  </script>
+</body>
+</html>
